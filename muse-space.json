@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "角色房间与 AI 团队",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "角色房间",
+    "AI团队",
+    "扭蛋打卡",
+    "小应用"
+  ],
+  "summary": "陪伴角色房间加多模型团队记账控制台",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}

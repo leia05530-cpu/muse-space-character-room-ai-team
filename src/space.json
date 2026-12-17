@@ -1,0 +1,8 @@
+{
+  "description": "通用角色房间与AI团队空间：角色房间、AI团队控制台、空间管理、系统诊断、S3控制台、Charm小应用。",
+  "entry": "client/dist/index.html",
+  "name": "角色房间与 AI 团队",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "character-room-ai-team"
+}
